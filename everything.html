@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POPTICKET - Movie Booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- EXTERNAL STYLESHEET -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- HEADER SECTION -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>POP<span>TICKET</span></h1>
+                    <div class="tagline">TICKETS AT YOUR FINGERTIPS</div>
+                </div>
+                <div class="auth-buttons" id="authButtons">
+                    <!-- This will be dynamically updated based on login status -->
+                    <button class="btn btn-login" id="loginBtn"><i class="fas fa-user"></i> LOG IN</button>
+                    <button class="btn btn-signup" id="signupBtn"><i class="fas fa-user-plus"></i> SIGN UP</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGATION SECTION -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-film"></i> Movies</a></li>
+                <li><a href="#"><i class="fas fa-calendar-alt"></i> Events</a></li>
+                <li><a href="#"><i class="fas fa-theater-masks"></i> Theaters</a></li>
+                <li><a href="#"><i class="fas fa-gift"></i> Offers</a></li>
+                <li><a href="#"><i class="fas fa-headset"></i> Support</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- HERO SECTION -->
+        <div class="hero">
+            <h2>Experience Movies Like Never Before</h2>
+            <p>Book tickets for the latest blockbusters, exclusive events, and premium theater experiences</p>
+            <button class="btn-hero" id="exploreBtn">Explore Now</button>
+        </div>
+
+        <!-- MAIN CONTENT SECTION -->
+        <div class="main-content">
+            <div class="featured-content">
+                <h2 class="section-title">Now Showing</h2>
+                <div class="movies-grid">
+                    <!-- Movie 1 -->
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/1200x/3d/53/e7/3d53e74cd15edea57d45bbf338deae89.jpg"
+                            alt="F1 The Movie" class="movie-poster">
+                        <div class="movie-info">
+                            <h3 class="movie-title">F1: The Movie</h3>
+                            <p class="movie-genre">Action, Sports</p>
+                            <div class="movie-meta">
+                                <span class="movie-rating"><i class="fas fa-star"></i> 8.5/10</span>
+                                <button class="btn-book">Book Now</button>
+                            </div>
+
+                            <!-- Hall Timings for Movie 1 -->
+                            <div class="hall-timings">
+                                <div class="timing-title">Hall 1 - Premium</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 1"
+                                        data-time="10:00 AM">10:00 AM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 1"
+                                        data-time="1:30 PM">1:30 PM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 1"
+                                        data-time="5:00 PM">5:00 PM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 1"
+                                        data-time="8:30 PM">8:30 PM</button>
+                                </div>
+
+                                <div class="timing-title">Hall 2 - Standard</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 2"
+                                        data-time="11:00 AM">11:00 AM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 2"
+                                        data-time="2:30 PM">2:30 PM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 2"
+                                        data-time="6:00 PM">6:00 PM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 2"
+                                        data-time="9:30 PM">9:30 PM</button>
+                                </div>
+
+                                <div class="timing-title">Hall 3 - IMAX</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 3"
+                                        data-time="12:00 PM">12:00 PM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 3"
+                                        data-time="4:00 PM">4:00 PM</button>
+                                    <button class="timing-btn" data-movie="F1: The Movie" data-hall="Hall 3"
+                                        data-time="7:30 PM">7:30 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Movie 2 -->
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/1200x/90/8d/ef/908def0950d02be1095a8f6715cffd9c.jpg"
+                            alt="Avengers Endgame" class="movie-poster">
+                        <div class="movie-info">
+                            <h3 class="movie-title">Avengers: Endgame</h3>
+                            <p class="movie-genre">Action, Adventure</p>
+                            <div class="movie-meta">
+                                <span class="movie-rating"><i class="fas fa-star"></i> 9.0/10</span>
+                                <button class="btn-book">Book Now</button>
+                            </div>
+
+                            <!-- Hall Timings for Movie 2 -->
+                            <div class="hall-timings">
+                                <div class="timing-title">Hall 1 - Premium</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 1"
+                                        data-time="9:30 AM">9:30 AM</button>
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 1"
+                                        data-time="1:00 PM">1:00 PM</button>
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 1"
+                                        data-time="4:30 PM">4:30 PM</button>
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 1"
+                                        data-time="8:00 PM">8:00 PM</button>
+                                </div>
+
+                                <div class="timing-title">Hall 2 - Standard</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 2"
+                                        data-time="10:30 AM">10:30 AM</button>
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 2"
+                                        data-time="2:00 PM">2:00 PM</button>
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 2"
+                                        data-time="5:30 PM">5:30 PM</button>
+                                    <button class="timing-btn" data-movie="Avengers: Endgame" data-hall="Hall 2"
+                                        data-time="9:00 PM">9:00 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Movie 3 -->
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/736x/06/5f/b4/065fb428f8faad7f37dc5ede4fa9429f.jpg"
+                            alt="Fast and Furious Tokyo Drift" class="movie-poster">
+                        <div class="movie-info">
+                            <h3 class="movie-title">Fast & Furious: Tokyo Drift</h3>
+                            <p class="movie-genre">Action, Racing</p>
+                            <div class="movie-meta">
+                                <span class="movie-rating"><i class="fas fa-star"></i> 7.5/10</span>
+                                <button class="btn-book">Book Now</button>
+                            </div>
+
+                            <!-- Hall Timings for Movie 3 -->
+                            <div class="hall-timings">
+                                <div class="timing-title">Hall 2 - Standard</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="Fast & Furious: Tokyo Drift"
+                                        data-hall="Hall 2" data-time="11:30 AM">11:30 AM</button>
+                                    <button class="timing-btn" data-movie="Fast & Furious: Tokyo Drift"
+                                        data-hall="Hall 2" data-time="3:00 PM">3:00 PM</button>
+                                    <button class="timing-btn" data-movie="Fast & Furious: Tokyo Drift"
+                                        data-hall="Hall 2" data-time="6:30 PM">6:30 PM</button>
+                                </div>
+
+                                <div class="timing-title">Hall 3 - IMAX</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="Fast & Furious: Tokyo Drift"
+                                        data-hall="Hall 3" data-time="1:00 PM">1:00 PM</button>
+                                    <button class="timing-btn" data-movie="Fast & Furious: Tokyo Drift"
+                                        data-hall="Hall 3" data-time="5:00 PM">5:00 PM</button>
+                                    <button class="timing-btn" data-movie="Fast & Furious: Tokyo Drift"
+                                        data-hall="Hall 3" data-time="8:30 PM">8:30 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Movie 4 -->
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/736x/8a/85/2a/8a852a300d3560e749e7c689eb996b4e.jpg"
+                            alt="The Dark Knight" class="movie-poster">
+                        <div class="movie-info">
+                            <h3 class="movie-title">The Dark Knight</h3>
+                            <p class="movie-genre">Action, Thriller</p>
+                            <div class="movie-meta">
+                                <span class="movie-rating"><i class="fas fa-star"></i> 9.5/10</span>
+                                <button class="btn-book">Book Now</button>
+                            </div>
+
+                            <!-- Hall Timings for Movie 4 -->
+                            <div class="hall-timings">
+                                <div class="timing-title">Hall 1 - Premium</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="The Dark Knight" data-hall="Hall 1"
+                                        data-time="10:30 AM">10:30 AM</button>
+                                    <button class="timing-btn" data-movie="The Dark Knight" data-hall="Hall 1"
+                                        data-time="2:00 PM">2:00 PM</button>
+                                    <button class="timing-btn" data-movie="The Dark Knight" data-hall="Hall 1"
+                                        data-time="5:30 PM">5:30 PM</button>
+                                </div>
+
+                                <div class="timing-title">Hall 3 - IMAX</div>
+                                <div class="timing-options">
+                                    <button class="timing-btn" data-movie="The Dark Knight" data-hall="Hall 3"
+                                        data-time="12:30 PM">12:30 PM</button>
+                                    <button class="timing-btn" data-movie="The Dark Knight" data-hall="Hall 3"
+                                        data-time="4:30 PM">4:30 PM</button>
+                                    <button class="timing-btn" data-movie="The Dark Knight" data-hall="Hall 3"
+                                        data-time="8:00 PM">8:00 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIDEBAR SECTION -->
+            <div class="sidebar">
+                <h2 class="sidebar-title">Special Offers</h2>
+
+                <div class="promo-card">
+                    <h3 class="promo-title">Weekday Discount</h3>
+                    <p>20% off on all tickets for Monday to Thursday shows</p>
+                </div>
+
+                <div class="promo-card">
+                    <h3 class="promo-title">Student Special</h3>
+                    <p>Flash your student ID for 25% off on any show</p>
+                </div>
+
+                <div class="promo-card">
+                    <h3 class="promo-title">Family Package</h3>
+                    <p>Get 4 tickets + 4 combos for just $50</p>
+                </div>
+
+                <h2 class="sidebar-title" style="margin-top: 30px;">Coming Soon</h2>
+                <ul class="footer-links">
+                    <li><a href="#">Dune: Part Two</a></li>
+                    <li><a href="#">Black Panther 2</a></li>
+                    <li><a href="#">The Marvels</a></li>
+                    <li><a href="#">Indiana Jones 5</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Locations</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">New York</a></li>
+                        <li><a href="#">Los Angeles</a></li>
+                        <li><a href="#">Chicago</a></li>
+                        <li><a href="#">Miami</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Connect With Us</h3>
+                    <p>Follow us on social media for updates and offers</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>© 2023 POPTICKET. ALL RIGHTS RESERVED</p>
+                <p>Contact: 980000000 | support@popticket.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALS SECTION -->
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Login to POPTICKET</h2>
+                <span class="close-modal" id="closeLogin">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" class="form-control" placeholder="Enter your email"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password"
+                            required>
+                    </div>
+                    <div class="remember-forgot">
+                        <div class="remember-me">
+                            <input type="checkbox" id="rememberMe">
+                            <label for="rememberMe">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn-modal">Log In</button>
+
+                    <div class="social-login">
+                        <p>Or log in with</p>
+                        <div class="social-buttons">
+                            <div class="social-btn facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </div>
+                            <div class="social-btn google">
+                                <i class="fab fa-google"></i>
+                            </div>
+                            <div class="social-btn twitter">
+                                <i class="fab fa-twitter"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <p>Don't have an account? <a href="#" id="switchToSignup">Sign up</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create an Account</h2>
+                <span class="close-modal" id="closeSignup">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="signupForm">
+                    <div class="form-group">
+                        <label for="signupName">Full Name</label>
+                        <input type="text" id="signupName" class="form-control" placeholder="Enter your full name"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email Address</label>
+                        <input type="email" id="signupEmail" class="form-control" placeholder="Enter your email"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phoneNumber">Phone Number</label>
+                        <input type="tel" id="phoneNumber" class="form-control" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" class="form-control" placeholder="Create a password"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" class="form-control"
+                            placeholder="Confirm your password" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="checkbox" id="agreeTerms" required>
+                        <label for="agreeTerms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy
+                                Policy</a></label>
+                    </div>
+                    <button type="submit" class="btn-modal">Create Account</button>
+
+                    <div class="social-login">
+                        <p>Or sign up with</p>
+                        <div class="social-buttons">
+                            <div class="social-btn facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </div>
+                            <div class="social-btn google">
+                                <i class="fab fa-google"></i>
+                            </div>
+                            <div class="social-btn twitter">
+                                <i class="fab fa-twitter"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <p>Already have an account? <a href="#" id="switchToLogin">Log in</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cinema Hall Modal -->
+    <div class="modal" id="hallModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="hallModalTitle">Select Your Seats</h2>
+                <span class="close-modal" id="closeHall">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="hall-container">
+                    <div class="hall-header">
+                        <h2 class="hall-title" id="modalMovieTitle">Movie Title</h2>
+                        <div class="hall-info">
+                            <div class="info-item" id="modalTime">TIME: 7:30 PM</div>
+                            <div class="info-item">DATE: OCT 10, 2023</div>
+                            <div class="info-item" id="modalHall">HALL: PREMIUM 1</div>
+                        </div>
+                    </div>
+
+                    <div class="screen-container">
+                        <div class="screen">SCREEN THIS SIDE</div>
+                        <div class="screen-label">SCREEN</div>
+                    </div>
+
+                    <div class="seating-area">
+                        <!-- Row A -->
+                        <div class="row">
+                            <div class="row-label">A</div>
+                            <div class="seats">
+                                <div class="seat" data-seat="A1">1</div>
+                                <div class="seat" data-seat="A2">2</div>
+                                <div class="seat" data-seat="A3">3</div>
+                                <div class="seat" data-seat="A4">4</div>
+                                <div class="seat accessible" data-seat="A5">5</div>
+                                <div class="seat accessible" data-seat="A6">6</div>
+                                <div class="seat" data-seat="A7">7</div>
+                                <div class="seat" data-seat="A8">8</div>
+                            </div>
+                        </div>
+
+                        <!-- Row B -->
+                        <div class="row">
+                            <div class="row-label">B</div>
+                            <div class="seats">
+                                <div class="seat" data-seat="B1">1</div>
+                                <div class="seat" data-seat="B2">2</div>
+                                <div class="seat" data-seat="B3">3</div>
+                                <div class="seat" data-seat="B4">4</div>
+                                <div class="seat" data-seat="B5">5</div>
+                                <div class="seat" data-seat="B6">6</div>
+                                <div class="seat" data-seat="B7">7</div>
+                                <div class="seat" data-seat="B8">8</div>
+                            </div>
+                        </div>
+
+                        <!-- Row C -->
+                        <div class="row">
+                            <div class="row-label">C</div>
+                            <div class="seats">
+                                <div class="seat" data-seat="C1">1</div>
+                                <div class="seat" data-seat="C2">2</div>
+                                <div class="seat" data-seat="C3">3</div>
+                                <div class="seat" data-seat="C4">4</div>
+                                <div class="seat" data-seat="C5">5</div>
+                                <div class="seat" data-seat="C6">6</div>
+                                <div class="seat" data-seat="C7">7</div>
+                                <div class="seat" data-seat="C8">8</div>
+                            </div>
+                        </div>
+
+                        <!-- Row D -->
+                        <div class="row">
+                            <div class="row-label">D</div>
+                            <div class="seats">
+                                <div class="seat" data-seat="D1">1</div>
+                                <div class="seat" data-seat="D2">2</div>
+                                <div class="seat" data-seat="D3">3</div>
+                                <div class="seat" data-seat="D4">4</div>
+                                <div class="seat" data-seat="D5">5</div>
+                                <div class="seat" data-seat="D6">6</div>
+                                <div class="seat" data-seat="D7">7</div>
+                                <div class="seat" data-seat="D8">8</div>
+                            </div>
+                        </div>
+
+                        <!-- Row E (VIP) -->
+                        <div class="row">
+                            <div class="row-label">E</div>
+                            <div class="seats">
+                                <div class="seat vip" data-seat="E1">1</div>
+                                <div class="seat vip" data-seat="E2">2</div>
+                                <div class="aisle"></div>
+                                <div class="seat vip" data-seat="E3">3</div>
+                                <div class="seat vip" data-seat="E4">4</div>
+                                <div class="aisle"></div>
+                                <div class="seat vip" data-seat="E5">5</div>
+                                <div class="seat vip" data-seat="E6">6</div>
+                            </div>
+                        </div>
+
+                        <!-- Row F (VIP) -->
+                        <div class="row">
+                            <div class="row-label">F</div>
+                            <div class="seats">
+                                <div class="seat vip" data-seat="F1">1</div>
+                                <div class="seat vip" data-seat="F2">2</div>
+                                <div class="aisle"></div>
+                                <div class="seat vip" data-seat="F3">3</div>
+                                <div class="seat vip" data-seat="F4">4</div>
+                                <div class="aisle"></div>
+                                <div class="seat vip" data-seat="F5">5</div>
+                                <div class="seat vip" data-seat="F6">6</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="legend">
+                        <div class="legend-item">
+                            <div class="legend-color available"></div>
+                            <span>Available</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color selected-legend"></div>
+                            <span>Selected</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color occupied-legend"></div>
+                            <span>Occupied</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color vip-legend"></div>
+                            <span>VIP</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color accessible-legend"></div>
+                            <span>Accessible</span>
+                        </div>
+                    </div>
+
+                    <div class="booking-summary">
+                        <h3 class="summary-title">Booking Summary</h3>
+                        <p>Selected Seats:</p>
+                        <div class="selected-seats" id="modalSelectedSeats">
+                            <!-- Selected seats will appear here -->
+                        </div>
+                        <div class="total-price" id="modalTotalPrice">Total: $0.00</div>
+                        <button class="btn-confirm" id="modalConfirmBooking">CONFIRM BOOKING</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXTERNAL SCRIPTS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
